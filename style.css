@@ -1,0 +1,26 @@
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #ddead1;
+    color: black;
+}
+
+.navbar {
+    background-color: #95bb72 !important;
+}
+
+.nav-item {
+    color: #c7ddb5 !important;
+}
+
+.foot {
+ background-color: #95bb72 !important;
+}
+
+.habi {
+    background-color: #ddead1 !important;
+}
+
+.imagen {
+    height: 50px !important;
+    width: 50px !important;
+}
